@@ -3,7 +3,7 @@
 # Example project with Django unit tests and GitHub actions
 
 This web app should have two pages, 
-
+[venv](venv)
 * The welcoming home page http://127.0.0.1:8000/
 * The extremely accurate math page http://127.0.0.1:8000/two_plus_two 
 
